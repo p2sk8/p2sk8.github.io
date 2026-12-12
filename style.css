@@ -358,23 +358,18 @@ main {
 }
 
 .facts {
-    display: flex;
-    flex-wrap: wrap;
-    margin-top: 2.5rem;
-    padding-top: 1.5rem;
+    display: grid;
+    gap: 0.55rem;
+    margin-top: 2.25rem;
+    padding-top: 1.4rem;
     border-top: 1px solid var(--border);
 }
 
 .facts div {
-    padding-right: 1.75rem;
-    margin-right: 1.75rem;
-    border-right: 1px solid var(--border);
-}
-
-.facts div:last-child {
-    border-right: none;
-    margin-right: 0;
-    padding-right: 0;
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    align-items: baseline;
+    gap: 1rem;
 }
 
 .facts dt {
@@ -738,8 +733,8 @@ main {
     }
 
     .facts div {
-        padding-right: 1.1rem;
-        margin-right: 1.1rem;
+        grid-template-columns: 1fr;
+        gap: 0;
     }
 
     .section {
