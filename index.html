@@ -3,51 +3,92 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Suracha Konkhrua — Projects</title>
-    <meta name="description" content="Projects by Suracha Konkhrua (Punpun), Computer Engineering and Digital Technology student at Chulalongkorn University.">
+    <title>Suracha Konkhrua (Punpun) — Projects</title>
+    <meta name="description" content="Projects by Suracha Konkhrua (Punpun), Computer Engineering and Digital Technology student at Chulalongkorn University, looking for a software development internship.">
+    <meta name="theme-color" content="#163673">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Suracha Konkhrua (Punpun) — Projects">
+    <meta property="og:description" content="CEDT student at Chulalongkorn University building web apps and games. Open to software development internships.">
+    <meta property="og:url" content="https://p2sk8.github.io/">
+    <meta property="og:image" content="https://p2sk8.github.io/images/math-map-matthayom.jpg">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23163673'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Arial,sans-serif' font-weight='800' font-size='30' fill='white'%3ESK%3C/text%3E%3C/svg%3E">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
+    <script>document.documentElement.classList.add("js");</script>
 </head>
 <body>
-    <header class="nav">
-        <a class="brand" href="#top">p2sk8<span>.</span></a>
-        <nav>
-            <a href="#projects">Projects</a>
-            <a href="#contact">Contact</a>
-        </nav>
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+        <symbol id="i-github" viewBox="0 0 24 24"><path fill="currentColor" d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.56-.29-5.25-1.28-5.25-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.7 5.38-5.26 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></symbol>
+        <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M7 17 17 7M8 7h9v9"/></symbol>
+        <symbol id="i-down" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M12 5v14M6 13l6 6 6-6"/></symbol>
+        <symbol id="i-mail" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M3 6h18v12H3zM3 7l9 6 9-6"/></symbol>
+        <symbol id="i-play" viewBox="0 0 24 24"><path fill="currentColor" d="M8 5.5v13a1 1 0 0 0 1.5.86l10.5-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5Z"/></symbol>
+        <symbol id="i-award" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 15a6 6 0 1 0 0-12 6 6 0 0 0 0 12Zm-3.5-1.2L7 22l5-3 5 3-1.5-8.2"/></symbol>
+    </svg>
+
+    <a class="skip" href="#projects">Skip to projects</a>
+
+    <header class="nav" id="nav">
+        <div class="nav-inner">
+            <a class="brand" href="#top" aria-label="Back to top">
+                <span class="mono">SK</span>
+                <span class="brand-name">Suracha K.</span>
+            </a>
+            <nav>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+                <a class="nav-icon" href="https://github.com/p2sk8" target="_blank" rel="noopener" aria-label="GitHub profile">
+                    <svg><use href="#i-github"/></svg>
+                </a>
+            </nav>
+        </div>
     </header>
 
     <main id="top">
         <section class="hero">
-            <img class="avatar" src="images/profile.jpg" alt="Photo of Suracha Konkhrua" width="240" height="360">
-            <div class="hero-text">
-            <h1>Suracha Konkhrua</h1>
-            <p class="nick">(Punpun)</p>
-            <p class="lead">
-                Computer Engineering and Digital Technology (CEDT) student at Chulalongkorn University.
-                I build web apps and games, and I'm looking for a <strong>software development internship</strong>.
-            </p>
-            <div class="actions">
-                <a class="btn primary" href="#projects">See my projects</a>
-                <a class="btn" href="https://github.com/p2sk8" target="_blank" rel="noopener">GitHub</a>
+            <div class="photo reveal">
+                <img src="images/profile.jpg" alt="Suracha Konkhrua" width="600" height="900">
             </div>
+            <div class="hero-text reveal">
+                <p class="status"><span class="dot"></span>Open to software development internships</p>
+                <h1>Suracha Konkhrua</h1>
+                <p class="nick">(Punpun)</p>
+                <p class="lead">
+                    Computer Engineering and Digital Technology student at
+                    <strong>Chulalongkorn University</strong>. I enjoy solving problems and building things,
+                    from full-stack web apps to games.
+                </p>
+                <div class="actions">
+                    <a class="btn primary" href="#projects">See my projects <svg><use href="#i-down"/></svg></a>
+                    <a class="btn" href="https://github.com/p2sk8" target="_blank" rel="noopener"><svg><use href="#i-github"/></svg> GitHub</a>
+                </div>
+                <dl class="facts">
+                    <div><dt>Studying</dt><dd>CEDT, Chulalongkorn</dd></div>
+                    <div><dt>POSN Computer Olympiad</dt><dd><a href="https://github.com/p2sk8/posncom" target="_blank" rel="noopener">200+ C++ solutions <svg><use href="#i-arrow"/></svg></a></dd></div>
+                </dl>
             </div>
         </section>
 
         <section id="projects" class="section">
-            <h2 class="section-title">Projects</h2>
+            <header class="section-head reveal">
+                <p class="eyebrow">Selected work</p>
+                <h2 class="section-title">Projects</h2>
+            </header>
+
             <div class="projects">
 
-                <article class="project">
-                    <a class="project-shot" href="https://math-map-matthayom.vercel.app/" target="_blank" rel="noopener">
-                        <img src="images/math-map-matthayom.jpg" alt="Math Map Matthayom home page" loading="lazy">
+                <article class="project reveal">
+                    <a class="shot" href="https://math-map-matthayom.vercel.app/" target="_blank" rel="noopener" aria-label="Open Math Map Matthayom live site">
+                        <span class="shot-bar"><i></i><i></i><i></i><span>math-map-matthayom.vercel.app</span></span>
+                        <span class="shot-img"><img src="images/math-map-matthayom.jpg" alt="Math Map Matthayom home page" loading="lazy" width="813" height="621"></span>
                     </a>
                     <div class="project-body">
+                        <p class="num">01</p>
                         <h3>Math Map Matthayom</h3>
-                        <p class="project-meta">National Software Contest 27th · 2025</p>
-                        <p>
+                        <p class="award"><svg><use href="#i-award"/></svg>National Software Contest 27th · Regional round · 2025</p>
+                        <p class="desc">
                             A website for learning, reviewing and practising secondary-school maths, based on the IPST
                             curriculum. Students read lessons by chapter, follow a roadmap of how topics connect,
                             and practise with problems and a leaderboard.
@@ -57,22 +98,24 @@
                             <li>Designed the UI/UX and pitched to judges at the NSC regional round</li>
                             <li>Received a 10,000 baht development grant from NSTDA</li>
                         </ul>
-                        <ul class="tags"><li>React</li><li>Tailwind CSS</li><li>React Flow</li><li>Express.js</li><li>MongoDB</li><li>JWT</li></ul>
+                        <ul class="tags" aria-label="Tech stack"><li>React</li><li>Tailwind CSS</li><li>React Flow</li><li>Express.js</li><li>MongoDB</li><li>JWT</li></ul>
                         <div class="links">
-                            <a href="https://math-map-matthayom.vercel.app/" target="_blank" rel="noopener">Live site ↗</a>
-                            <a href="https://github.com/p2sk8/math-map-matthayom" target="_blank" rel="noopener">Source code ↗</a>
+                            <a class="btn sm primary" href="https://math-map-matthayom.vercel.app/" target="_blank" rel="noopener">Live site <svg><use href="#i-arrow"/></svg></a>
+                            <a class="btn sm" href="https://github.com/p2sk8/math-map-matthayom" target="_blank" rel="noopener"><svg><use href="#i-github"/></svg> Source</a>
                         </div>
                     </div>
                 </article>
 
-                <article class="project">
-                    <a class="project-shot" href="https://ahcarus.itch.io/elf-the-savior-extricate-the-lost-paradise" target="_blank" rel="noopener">
-                        <img src="images/elf-the-savior.jpg" alt="Elf The Savior main menu" loading="lazy">
+                <article class="project reveal">
+                    <a class="shot" href="https://ahcarus.itch.io/elf-the-savior-extricate-the-lost-paradise" target="_blank" rel="noopener" aria-label="Open Elf The Savior on itch.io">
+                        <span class="shot-bar"><i></i><i></i><i></i><span>Unity · PC game</span></span>
+                        <span class="shot-img"><img src="images/elf-the-savior.jpg" alt="Elf The Savior main menu" loading="lazy" width="744" height="416"></span>
                     </a>
                     <div class="project-body">
+                        <p class="num">02</p>
                         <h3>Elf The Savior: Extricate The Lost Paradise</h3>
-                        <p class="project-meta">National Software Contest 26th · 2024 · National finalist</p>
-                        <p>
+                        <p class="award"><svg><use href="#i-award"/></svg>National Software Contest 26th · National finalist · 2024</p>
+                        <p class="desc">
                             A 2.5D PC game with hand-drawn characters. Players guide an elf who fights monsters
                             and sorts garbage to restore a fallen paradise, raising awareness of ocean pollution.
                         </p>
@@ -81,22 +124,24 @@
                             <li>Led a team of 3, designed and developed the game in Unity with C#</li>
                             <li>Animated characters and built 3D models in Blender</li>
                         </ul>
-                        <ul class="tags"><li>Unity</li><li>C#</li><li>Blender</li><li>Photoshop</li></ul>
+                        <ul class="tags" aria-label="Tech stack"><li>Unity</li><li>C#</li><li>Blender</li><li>Photoshop</li></ul>
                         <div class="links">
-                            <a href="https://ahcarus.itch.io/elf-the-savior-extricate-the-lost-paradise" target="_blank" rel="noopener">Play on itch.io ↗</a>
-                            <a href="https://youtu.be/ZH4_q59HBiM" target="_blank" rel="noopener">Gameplay video ↗</a>
+                            <a class="btn sm primary" href="https://ahcarus.itch.io/elf-the-savior-extricate-the-lost-paradise" target="_blank" rel="noopener">Play on itch.io <svg><use href="#i-arrow"/></svg></a>
+                            <a class="btn sm" href="https://youtu.be/ZH4_q59HBiM" target="_blank" rel="noopener"><svg><use href="#i-play"/></svg> Gameplay video</a>
                         </div>
                     </div>
                 </article>
 
-                <article class="project">
-                    <a class="project-shot" href="https://in-my-life.p2sk8.workers.dev/" target="_blank" rel="noopener">
-                        <img src="images/in-my-life.jpg" alt="In My Life expenses tracker" loading="lazy">
+                <article class="project reveal">
+                    <a class="shot" href="https://in-my-life.p2sk8.workers.dev/" target="_blank" rel="noopener" aria-label="Open In My Life live site">
+                        <span class="shot-bar"><i></i><i></i><i></i><span>in-my-life.p2sk8.workers.dev</span></span>
+                        <span class="shot-img"><img src="images/in-my-life.jpg" alt="In My Life expenses tracker" loading="lazy" width="978" height="732"></span>
                     </a>
                     <div class="project-body">
+                        <p class="num">03</p>
                         <h3>In My Life</h3>
-                        <p class="project-meta">Personal web app · 2026</p>
-                        <p>
+                        <p class="award plain">Personal web app · 2026</p>
+                        <p class="desc">
                             A personal web app that brings my everyday tools into one place, built with an AI coding agent.
                             It currently has an expenses tracker and secure Google sign-in.
                         </p>
@@ -105,22 +150,24 @@
                             <li>Set up Supabase auth and database; reviewed and tested every feature</li>
                             <li>Deployed to Cloudflare Workers</li>
                         </ul>
-                        <ul class="tags"><li>TypeScript</li><li>TanStack Start</li><li>Tailwind</li><li>Supabase</li><li>Cloudflare</li><li>Playwright</li></ul>
+                        <ul class="tags" aria-label="Tech stack"><li>TypeScript</li><li>TanStack Start</li><li>Tailwind</li><li>Supabase</li><li>Cloudflare</li><li>Playwright</li></ul>
                         <div class="links">
-                            <a href="https://in-my-life.p2sk8.workers.dev/" target="_blank" rel="noopener">Live site ↗</a>
-                            <a href="https://github.com/p2sk8/in-my-life" target="_blank" rel="noopener">Source code ↗</a>
+                            <a class="btn sm primary" href="https://in-my-life.p2sk8.workers.dev/" target="_blank" rel="noopener">Live site <svg><use href="#i-arrow"/></svg></a>
+                            <a class="btn sm" href="https://github.com/p2sk8/in-my-life" target="_blank" rel="noopener"><svg><use href="#i-github"/></svg> Source</a>
                         </div>
                     </div>
                 </article>
 
-                <article class="project">
-                    <a class="project-shot top" href="/Pics-Paradise/">
-                        <img src="images/pics-paradise.jpg" alt="Pics Paradise home page" loading="lazy">
+                <article class="project reveal">
+                    <a class="shot top" href="/Pics-Paradise/" aria-label="Open Pics Paradise live site">
+                        <span class="shot-bar"><i></i><i></i><i></i><span>p2sk8.github.io/Pics-Paradise</span></span>
+                        <span class="shot-img"><img src="images/pics-paradise.jpg" alt="Pics Paradise home page" loading="lazy" width="704" height="779"></span>
                     </a>
                     <div class="project-body">
+                        <p class="num">04</p>
                         <h3>Pics Paradise</h3>
-                        <p class="project-meta">Personal web app · 2023 · my first React project</p>
-                        <p>
+                        <p class="award plain">Personal web app · 2023 · my first React project</p>
+                        <p class="desc">
                             An image gallery inspired by Unsplash. Users browse, search and download photos
                             from the Unsplash API on desktop and mobile.
                         </p>
@@ -128,10 +175,10 @@
                             <li>Built a responsive layout and learned the React component lifecycle</li>
                             <li>Consumed a REST API and deployed with GitHub Pages</li>
                         </ul>
-                        <ul class="tags"><li>React</li><li>TypeScript</li><li>React Router</li><li>Unsplash API</li></ul>
+                        <ul class="tags" aria-label="Tech stack"><li>React</li><li>TypeScript</li><li>React Router</li><li>Unsplash API</li></ul>
                         <div class="links">
-                            <a href="/Pics-Paradise/">Live site ↗</a>
-                            <a href="https://github.com/p2sk8/Pics-Paradise" target="_blank" rel="noopener">Source code ↗</a>
+                            <a class="btn sm primary" href="/Pics-Paradise/">Live site <svg><use href="#i-arrow"/></svg></a>
+                            <a class="btn sm" href="https://github.com/p2sk8/Pics-Paradise" target="_blank" rel="noopener"><svg><use href="#i-github"/></svg> Source</a>
                         </div>
                     </div>
                 </article>
@@ -139,22 +186,46 @@
             </div>
         </section>
 
-        <section id="contact" class="section contact">
-            <h2 class="section-title">Contact</h2>
-            <p>Open to software development internships. I'd love to hear from you.</p>
-            <a class="btn primary" href="mailto:suracha2550@gmail.com">suracha2550@gmail.com</a>
-            <ul class="socials">
-                <li><a href="https://github.com/p2sk8" target="_blank" rel="noopener">GitHub</a></li>
-            </ul>
+        <section id="contact" class="section">
+            <div class="contact reveal">
+                <p class="eyebrow">Contact</p>
+                <h2>Let's build something together</h2>
+                <p>I'm looking for a software development internship. If you think I'd be a good fit for your team, I'd love to hear from you.</p>
+                <div class="actions">
+                    <a class="btn light" href="mailto:suracha2550@gmail.com"><svg><use href="#i-mail"/></svg> suracha2550@gmail.com</a>
+                    <a class="btn outline-light" href="https://github.com/p2sk8" target="_blank" rel="noopener"><svg><use href="#i-github"/></svg> github.com/p2sk8</a>
+                </div>
+            </div>
         </section>
     </main>
 
     <footer class="footer">
-        <p>Suracha Konkhrua · <span id="year"></span></p>
+        <p>© <span id="year"></span> Suracha Konkhrua</p>
+        <a href="#top">Back to top ↑</a>
     </footer>
 
     <script>
         document.getElementById("year").textContent = new Date().getFullYear();
+
+        const nav = document.getElementById("nav");
+        const onScroll = () => nav.classList.toggle("scrolled", window.scrollY > 8);
+        onScroll();
+        window.addEventListener("scroll", onScroll, { passive: true });
+
+        const items = document.querySelectorAll(".reveal");
+        if ("IntersectionObserver" in window) {
+            const io = new IntersectionObserver((entries) => {
+                entries.forEach((e) => {
+                    if (e.isIntersecting) {
+                        e.target.classList.add("in");
+                        io.unobserve(e.target);
+                    }
+                });
+            }, { threshold: 0.12 });
+            items.forEach((el) => io.observe(el));
+        } else {
+            items.forEach((el) => el.classList.add("in"));
+        }
     </script>
 </body>
 </html>
