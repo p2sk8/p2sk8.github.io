@@ -3,16 +3,158 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
+    <title>Suracha Konkhrua — Projects</title>
+    <meta name="description" content="Projects by Suracha Konkhrua (Punpun), Computer Engineering and Digital Technology student at Chulalongkorn University.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Ubuntu+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
-    <title>ppskpunpun</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <a info="An image gallery web-application. (React JS)" href="/Pics-Paradise/">Pics-Paradise</a>
-    <a info="A simple-calculator web-application (Pure HTML/CSS/JS)" href="/simple-calculator/">simple-calculator</a>
-    <a info="A website for learning highschool mathematics" href="/math-map-matthayom/">Math Map Matthayom</a>
-    <a info="counter" href="/counter/">Counter</a>
+    <header class="nav">
+        <a class="brand" href="#top">p2sk8<span>.</span></a>
+        <nav>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main id="top">
+        <section class="hero">
+            <img class="avatar" src="images/profile.jpg" alt="Photo of Suracha Konkhrua" width="240" height="360">
+            <div class="hero-text">
+            <h1>Suracha Konkhrua</h1>
+            <p class="nick">(Punpun)</p>
+            <p class="lead">
+                Computer Engineering and Digital Technology (CEDT) student at Chulalongkorn University.
+                I build web apps and games, and I'm looking for a <strong>software development internship</strong>.
+            </p>
+            <div class="actions">
+                <a class="btn primary" href="#projects">See my projects</a>
+                <a class="btn" href="https://github.com/p2sk8" target="_blank" rel="noopener">GitHub</a>
+            </div>
+            </div>
+        </section>
+
+        <section id="projects" class="section">
+            <h2 class="section-title">Projects</h2>
+            <div class="projects">
+
+                <article class="project">
+                    <a class="project-shot" href="https://math-map-matthayom.vercel.app/" target="_blank" rel="noopener">
+                        <img src="images/math-map-matthayom.jpg" alt="Math Map Matthayom home page" loading="lazy">
+                    </a>
+                    <div class="project-body">
+                        <h3>Math Map Matthayom</h3>
+                        <p class="project-meta">National Software Contest 27th · 2025</p>
+                        <p>
+                            A website for learning, reviewing and practising secondary-school maths, based on the IPST
+                            curriculum. Students read lessons by chapter, follow a roadmap of how topics connect,
+                            and practise with problems and a leaderboard.
+                        </p>
+                        <ul class="points">
+                            <li>Led a team of 3 and built the full-stack site with the MERN stack</li>
+                            <li>Designed the UI/UX and pitched to judges at the NSC regional round</li>
+                            <li>Received a 10,000 baht development grant from NSTDA</li>
+                        </ul>
+                        <ul class="tags"><li>React</li><li>Tailwind CSS</li><li>React Flow</li><li>Express.js</li><li>MongoDB</li><li>JWT</li></ul>
+                        <div class="links">
+                            <a href="https://math-map-matthayom.vercel.app/" target="_blank" rel="noopener">Live site ↗</a>
+                            <a href="https://github.com/p2sk8/math-map-matthayom" target="_blank" rel="noopener">Source code ↗</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project">
+                    <a class="project-shot" href="https://ahcarus.itch.io/elf-the-savior-extricate-the-lost-paradise" target="_blank" rel="noopener">
+                        <img src="images/elf-the-savior.jpg" alt="Elf The Savior main menu" loading="lazy">
+                    </a>
+                    <div class="project-body">
+                        <h3>Elf The Savior: Extricate The Lost Paradise</h3>
+                        <p class="project-meta">National Software Contest 26th · 2024 · National finalist</p>
+                        <p>
+                            A 2.5D PC game with hand-drawn characters. Players guide an elf who fights monsters
+                            and sorts garbage to restore a fallen paradise, raising awareness of ocean pollution.
+                        </p>
+                        <ul class="points">
+                            <li>Reached the national final as 1 of 17 teams nationwide</li>
+                            <li>Led a team of 3, designed and developed the game in Unity with C#</li>
+                            <li>Animated characters and built 3D models in Blender</li>
+                        </ul>
+                        <ul class="tags"><li>Unity</li><li>C#</li><li>Blender</li><li>Photoshop</li></ul>
+                        <div class="links">
+                            <a href="https://ahcarus.itch.io/elf-the-savior-extricate-the-lost-paradise" target="_blank" rel="noopener">Play on itch.io ↗</a>
+                            <a href="https://youtu.be/ZH4_q59HBiM" target="_blank" rel="noopener">Gameplay video ↗</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project">
+                    <a class="project-shot" href="https://in-my-life.p2sk8.workers.dev/" target="_blank" rel="noopener">
+                        <img src="images/in-my-life.jpg" alt="In My Life expenses tracker" loading="lazy">
+                    </a>
+                    <div class="project-body">
+                        <h3>In My Life</h3>
+                        <p class="project-meta">Personal web app · 2026</p>
+                        <p>
+                            A personal web app that brings my everyday tools into one place, built with an AI coding agent.
+                            It currently has an expenses tracker and secure Google sign-in.
+                        </p>
+                        <ul class="points">
+                            <li>Chose the stack, designed wireframes and wrote feature specs for the agent</li>
+                            <li>Set up Supabase auth and database; reviewed and tested every feature</li>
+                            <li>Deployed to Cloudflare Workers</li>
+                        </ul>
+                        <ul class="tags"><li>TypeScript</li><li>TanStack Start</li><li>Tailwind</li><li>Supabase</li><li>Cloudflare</li><li>Playwright</li></ul>
+                        <div class="links">
+                            <a href="https://in-my-life.p2sk8.workers.dev/" target="_blank" rel="noopener">Live site ↗</a>
+                            <a href="https://github.com/p2sk8/in-my-life" target="_blank" rel="noopener">Source code ↗</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project">
+                    <a class="project-shot top" href="/Pics-Paradise/">
+                        <img src="images/pics-paradise.jpg" alt="Pics Paradise home page" loading="lazy">
+                    </a>
+                    <div class="project-body">
+                        <h3>Pics Paradise</h3>
+                        <p class="project-meta">Personal web app · 2023 · my first React project</p>
+                        <p>
+                            An image gallery inspired by Unsplash. Users browse, search and download photos
+                            from the Unsplash API on desktop and mobile.
+                        </p>
+                        <ul class="points">
+                            <li>Built a responsive layout and learned the React component lifecycle</li>
+                            <li>Consumed a REST API and deployed with GitHub Pages</li>
+                        </ul>
+                        <ul class="tags"><li>React</li><li>TypeScript</li><li>React Router</li><li>Unsplash API</li></ul>
+                        <div class="links">
+                            <a href="/Pics-Paradise/">Live site ↗</a>
+                            <a href="https://github.com/p2sk8/Pics-Paradise" target="_blank" rel="noopener">Source code ↗</a>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <section id="contact" class="section contact">
+            <h2 class="section-title">Contact</h2>
+            <p>Open to software development internships. I'd love to hear from you.</p>
+            <a class="btn primary" href="mailto:suracha2550@gmail.com">suracha2550@gmail.com</a>
+            <ul class="socials">
+                <li><a href="https://github.com/p2sk8" target="_blank" rel="noopener">GitHub</a></li>
+            </ul>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>Suracha Konkhrua · <span id="year"></span></p>
+    </footer>
+
+    <script>
+        document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
 </body>
 </html>
